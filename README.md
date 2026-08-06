@@ -1,5 +1,10 @@
 <h1 align="center">Hi 👋, I'm Ashutosh Sadhwani</h1>
-<h3 align="center">A passionate Backend developer from India , Currently expanding my expertise as a Full stack Developer</h3>
+
+<h3 align="center">
+💻 Java Backend Developer passionate about building scalable web applications using Spring Boot.<br>
+🚀 Currently exploring Full Stack Development, System Design, and Cloud Technologies.<br>
+🎯 Seeking Software Development Engineer (SDE) opportunities.
+</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ashutoshsadhwani&label=Profile%20views&color=0e75b6&style=flat" alt="ashutoshsadhwani" /> </p>
 
